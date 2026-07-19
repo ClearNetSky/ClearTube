@@ -1,0 +1,9 @@
+# ClearTube — Military Propaganda / videos.txt
+# Одно видео на строку: полный URL или 11-символьный ID видео.
+# One video per line: full URL or the 11-character video ID.
+#
+# Примеры / Examples:
+# https://www.youtube.com/watch?v=XXXXXXXXXXX
+# https://youtu.be/XXXXXXXXXXX
+# https://www.youtube.com/shorts/XXXXXXXXXXX
+# XXXXXXXXXXX

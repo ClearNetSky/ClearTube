@@ -1,0 +1,73 @@
+# ClearTube — NSFW / channels.txt
+# Один канал на строку: полный URL, @имя (handle) или ID канала (начинается с UC).
+# One channel per line: full URL, @handle, or channel ID (starts with UC).
+#
+# Примеры / Examples:
+# https://www.youtube.com/@somechannel
+# @somechannel
+# UCxxxxxxxxxxxxxxxxxxxxxx
+UCoDciNPPmjj-_9M7cBNEh3g
+UCBCGBqskvVtk9vzvF9SteFg
+UCYCxeHyipI0SgAI5sN0zeVA
+UCmLikjvvK6stGnsegqGtOhQ
+UCtCQ0F3QKhdtABT0CX_600w
+UChbreVQlU1Nsab-Qc40MPLQ
+UC82ZXvhRDh2aNvTexqKbyEw
+UC7ei-a3m9xq4XQz1tuiJXWw
+UCGXrQ4Tj89OgFbDFUopjAjA
+UCvF6AvxioXR7pgCNfHPiqmA
+UCPpy0c4q-t8aj1ljKifHu-g
+UCRH1xOjwuUptXOjQnUkmO8Q
+UC2GJo2LJPulWXXG8owUtDjQ
+UCTHnyQUcCEp0-WreYIcpNYA
+UCPIWlPLzwVigLpibdI3TUAA
+UCYMvNeBWfK7NjUcwT-m1qqw
+UCgxeOSY3UYJMU9QXhdyD2vg
+UCqMcAm87IkUKUHu903pH9KQ
+UCn73i2AfSKpaJoVn4T19HHw
+UCTWM2BCl1-jTfQE910VkNkA
+UCeNT9EM5Wu16xbeemH8Szmg
+UCwHwOUHm7pS0IaajlUjfMeA
+UCn_YioKIW-AzrHdhj7bbjzA
+UCyYCNbX6S604XVpwkVUgEKA
+UCQUeVCI-b-NQnjktvEiD52Q
+UCwqjFC9JltvhIEgDWszFZ-Q
+UCmqUWBQrF8xVdk1JyhsG4SQ
+UCpPzJkywuTW_FkviJFZuFsA
+UC-E3C5aD5Y8-QQHp_ytuJ1A
+UCKV3eLmVlKt3oXz6721oQQA
+UCyF976lgHbTh34Ags1fW2PA
+UCgyb8cxqmqayLTZNE01cEig
+UC84Gvcuy3P6foaQcAC25uOw
+UCZCT1cpXKazxEu-KEBANFSA
+UCugazfyvmHDaMkiKcawCkLQ
+UCAbMNEOTnhDHU1ou8WyNl0g
+UCI2IHIowQA4Z17DpkWfyCDw
+UCSmJ7rEbmM9PcNYCwBP9GOg
+UCujxfK6HCAuH1WQin7v4iEw
+UC9qAVXF1jMALkqaj6AMejkg
+UCWL_9MaaMy8ObTDPmVHemjA
+UCsZ1rsEX7YfKKTGUoLRV3uQ
+UC-9tJDzB15sJ7HVkkcAfQCA
+UCJF7-ssT62pZ5f0I-VBhksg
+UC4fx6v8NS2mDsvT2_PT3Q0g
+UC59RFSLW4olTA3YrBeP0N_w
+UCDe1Ak70iZVe_qRHwSslmqA
+UCzTrPBZREegz_Um-Z2ZuINQ
+UCnAHilgn2lhW9MSQvRHD5fQ
+UCJF0b_b1nAAL2GEANOL7boA
+UC6i0vBoW9jwCjeHgxFD9H8Q
+UCR_YOFduGqRxbitpdcBLp
+UCIIMxhN5UNAKb9Wi0HLgSIA
+UC6MSzdTnry2uynOWIB-tSDg
+UCkDtCKtPKlsg-gJO_m5D0mQ
+UCILbWXJUoIJTa8WAZnfwQhw
+UCU33LBpenD31wEryrwJzbEw
+UCLrjeeWATMkmFkadurpA32Q
+UC2z_d0bUfRgEhrqM4HHUERg
+UC7FEUnVPLv9sFGPAuou6o5g
+UCWxN02xXvOBEux3ZkO7fZDQ
+UCUaRmQdODOTHvzfY4fSksXA
+UCjKnExB2E4uq5xvqsCgCBtw
+UCTsitKk3-YkxmKsvaPltpmA
+UCALl6UrYtJndCXo2p6hANPQ

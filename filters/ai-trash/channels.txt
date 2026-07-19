@@ -1,0 +1,25 @@
+# ClearTube — AI Trash / channels.txt
+# Один канал на строку: полный URL, @имя (handle) или ID канала (начинается с UC).
+# One channel per line: full URL, @handle, or channel ID (starts with UC).
+#
+# Примеры / Examples:
+# https://www.youtube.com/@somechannel
+# @somechannel
+# UCxxxxxxxxxxxxxxxxxxxxxx
+UCIwR8PqHtN9CQMcPt7bpVDw
+UCNQgTglokas9N7VYKhEtvKw
+UC0otVr1-GyOJT-AoEBtTMGQ
+UCbogqxUb6S7I3c_iNjKSgPQ
+UCfX0qz7171KiKnwg-ls6lWg
+UC1Y5ejg_Fz0ARVkC4Ex_ILw
+UCtKhSbUtqu3bPJcYZ5oZpiA
+UCUn1FbvXwf4GDs5Kyqqx-ow
+UCHvwSAJsy7Jzf5q2Vw2ehsg
+UC8yhU0qriSxrfqyaGgwdkcQ
+UC3pOyaeJMmRYFeENSg5J1zg
+UCDZ2-2W54kPFDmUCNNRaOqA
+UC20WT22AGOjqghVU0yVTKKg
+UC7poV9xJBhbIDr3QyZ0gn6Q
+UCjxC-3x5pflxedFyS1LiTfA
+UCSHTwdxoFtQg2hFYqMC2zwg
+UCaKTLCgVwt_kACivmKqA6TA

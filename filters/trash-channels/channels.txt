@@ -1,0 +1,47 @@
+# ClearTube — Trash Channels / channels.txt
+# Один канал на строку: полный URL, @имя (handle) или ID канала (начинается с UC).
+# One channel per line: full URL, @handle, or channel ID (starts with UC).
+#
+# Примеры / Examples:
+# https://www.youtube.com/@somechannel
+# @somechannel
+# UCxxxxxxxxxxxxxxxxxxxxxx
+UCjFPu8rOAk1hleLQH6-7_Hg
+UCIXd9MbRhE7eXMG8X21kEMg
+UCJieKnYxhe6xuiv7WPLOFqg
+UCg0Y6Q0m3A_5X0CPY-IG3Yg
+@DeepOcean-sl6nl
+@SummerHouse-ib8dy
+@EasyDeep1012
+@deephits1511
+@DeepForest86
+@DeepVision68
+@SummerBeat-trending
+@DeepSoul.902
+@DeepHarmony.283
+@DeepLegacy.88
+UCc1lGoEVffJmXTrtd6GCn_A
+UCOu1-UnAtXiuwQAVIgTmNpg
+UCxCFrHFdKh5HYhoILIp20fw
+UCTRMunu79QvvHfzggnZ19sg
+UCfFwc9zLOK8gONQAYLaOInw
+UCw527CsYYlcRVR3W2ywMV0A
+UC18bHNKD21woNT7G0F4PN7Q
+UCQVxqW4hwqFZaElPp1eK8aw
+UC5XKgVBjBeXCw72ZCA7UD5A
+UCnAHilgn2lhW9MSQvRHD5fQ
+UC_L7fz1PtuNZrJEONwym2Kw
+UCMqUZ3KReNE1QV5EGP4myGw
+UC8Q-4G8OpGwlXV9T4OE8bGQ
+UCefTgoEiKwOXrjYFm5G4H3g
+UCkG-a8p49FhA-98RXtaCaLA
+UCvQfjKwUrRy5gtwrz8mE4_Q
+UCE2ht9JqsyE0jN-L27jDIrQ
+UCA9j4b9EUrGDebVeTjbDcaw
+UCQvqvr34xWLFJqhg4X3DRbQ
+UC43AmZ6protqe3k5yAzayPg
+UCugazfyvmHDaMkiKcawCkLQ
+UCLOHlgStBnCdYJ_7JSBYAgA
+UC1sq3R4ChLVmuB3KvhOH5HA
+UCn0K8lrpBBNSGtDwgUF0fwg
+UCi5MoHgQY0N0zA9Ba-NWTBw

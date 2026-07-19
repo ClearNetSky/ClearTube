@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru" data-lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClearTube — чистый YouTube</title>
+  <meta name="description" content="ClearTube — open-source Chrome extension that blocks unwanted YouTube channels, videos and comments. Preset filter packs, word filters, Shorts blocking. By Clear Net Sky.">
+  <link rel="icon" type="image/png" href="icon32.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#">
+      <img src="icon128.png" alt="" width="28" height="28">
+      <span>ClearTube</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#features"><span class="l-ru">Возможности</span><span class="l-en">Features</span></a>
+      <a href="#categories"><span class="l-ru">Категории</span><span class="l-en">Categories</span></a>
+      <a href="#how"><span class="l-ru">Как это работает</span><span class="l-en">How it works</span></a>
+      <a href="#install"><span class="l-ru">Установка</span><span class="l-en">Install</span></a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set-lang="ru">RU</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </div>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/ClearNetSky" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Clear Net Sky</p>
+        <h1>
+          <span class="l-ru">YouTube без мусора.</span>
+          <span class="l-en">YouTube without the garbage.</span>
+        </h1>
+        <p class="lead l-ru">
+          ClearTube — бесплатное расширение для Google Chrome с открытым кодом.
+          Оно скрывает нежелательные каналы, видео и комментарии по вашим спискам
+          и готовым пакетам фильтров. Все данные остаются на вашем компьютере.
+        </p>
+        <p class="lead l-en">
+          ClearTube is a free, open-source extension for Google Chrome.
+          It hides unwanted channels, videos and comments using your own lists
+          and preset filter packs. All data stays on your computer.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/ClearNetSky" target="_blank" rel="noopener">
+            <span class="l-ru">Скачать с GitHub</span><span class="l-en">Download on GitHub</span>
+          </a>
+          <a class="btn btn-ghost" href="#install">
+            <span class="l-ru">Как установить</span><span class="l-en">How to install</span>
+          </a>
+        </div>
+        <p class="hero-meta">
+          v1.0.0 &nbsp;·&nbsp; Manifest V3 &nbsp;·&nbsp; MIT
+          &nbsp;·&nbsp; <span class="l-ru">без телеметрии</span><span class="l-en">no telemetry</span>
+        </p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="mock">
+          <div class="mock-head">
+            <div class="mock-logo">
+              <img src="icon128.png" alt="" width="22" height="22">
+              <div>
+                <div class="mock-title">ClearTube</div>
+                <div class="mock-sub l-ru">от Clear Net Sky</div>
+                <div class="mock-sub l-en">by Clear Net Sky</div>
+              </div>
+            </div>
+            <div class="mock-pills"><span class="mock-pill">RU</span><span class="mock-pill">⚙</span></div>
+          </div>
+          <div class="mock-master">
+            <span class="l-ru">Защита включена</span><span class="l-en">Protection is ON</span>
+            <span class="mock-toggle on"></span>
+          </div>
+          <div class="mock-stats">
+            <span><b>1 284</b> <span class="l-ru">заблокировано всего</span><span class="l-en">blocked in total</span></span>
+          </div>
+          <div class="mock-cats">
+            <div class="mock-cat on">NSFW</div>
+            <div class="mock-cat on"><span class="l-ru">AI-мусор</span><span class="l-en">AI Trash</span></div>
+            <div class="mock-cat on"><span class="l-ru">Казино</span><span class="l-en">Casino</span></div>
+            <div class="mock-cat"><span class="l-ru">Пропаганда</span><span class="l-en">Propaganda</span></div>
+            <div class="mock-freedom">
+              <span class="l-ru">🕊️ Я хочу быть свободным</span>
+              <span class="l-en">🕊️ I want to be free</span>
+            </div>
+            <div class="mock-cat"><span class="l-ru">Секты</span><span class="l-en">Sects</span></div>
+            <div class="mock-cat"><span class="l-ru">Вредный контент</span><span class="l-en">Harmful Content</span></div>
+            <div class="mock-cat on"><span class="l-ru">Насилие</span><span class="l-en">Violence</span></div>
+            <div class="mock-cat on"><span class="l-ru">Треш-каналы</span><span class="l-en">Trash Channels</span></div>
+          </div>
+          <div class="mock-row">
+            <span class="l-ru">Блокировать Shorts</span><span class="l-en">Block Shorts</span>
+            <span class="mock-toggle on"></span>
+          </div>
+          <div class="mock-row">
+            <span class="l-ru">Скрыть комментарии</span><span class="l-en">Hide comments</span>
+            <span class="mock-toggle"></span>
+          </div>
+        </div>
+        <p class="mock-caption l-ru">Попап расширения</p>
+        <p class="mock-caption l-en">Extension popup</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="container">
+      <h2><span class="l-ru">Возможности</span><span class="l-en">Features</span></h2>
+      <div class="feature-grid">
+
+        <div class="feature">
+          <svg class="ficon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3.5V12c0 4.8-3.4 8.4-8 10-4.6-1.6-8-5.2-8-10V5.5L12 2z"/></svg>
+          <h3><span class="l-ru">Готовые пакеты фильтров</span><span class="l-en">Preset filter packs</span></h3>
+          <p class="l-ru">8 категорий: NSFW, AI-мусор, казино, военная пропаганда, религия, человечество, насилие, треш-каналы. Каждая — три простых текстовых файла, которые легко дополнять.</p>
+          <p class="l-en">8 categories: NSFW, AI trash, casino, military propaganda, religion, humanity, violence, trash channels. Each one is three plain text files that are easy to extend.</p>
+        </div>
+
+        <div class="feature">
+          <svg class="ficon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 10l7-7 7 7"/></svg>
+          <h3><span class="l-ru">Кнопка «Я хочу быть свободным»</span><span class="l-en">The “I want to be free” button</span></h3>
+          <p class="l-ru">Включает все категории одним нажатием. Для тех, кто принял решение — и не хочет настраивать каждый переключатель по отдельности.</p>
+          <p class="l-en">Turns on every category with a single click. For people who have made a decision — and don't want to flip every switch one by one.</p>
+        </div>
+
+        <div class="feature">
+          <svg class="ficon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+          <h3><span class="l-ru">Свои фильтры</span><span class="l-en">Your own filters</span></h3>
+          <p class="l-ru">Слова, каналы и видео — вручную на странице настроек. Экспорт и импорт настроек одним файлом.</p>
+          <p class="l-en">Words, channels and videos — managed on the options page. Settings export and import as a single file.</p>
+        </div>
+
+        <div class="feature">
+          <svg class="ficon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.5 16 2-6.5L20 11.5 4 4z"/></svg>
+          <h3><span class="l-ru">Блокировка в один клик</span><span class="l-en">One-click blocking</span></h3>
+          <p class="l-ru">Кнопка на каждом видео при наведении, пункт в контекстном меню правой кнопки, скрытие авторов комментариев во всех роликах сразу.</p>
+          <p class="l-en">A button on every video on hover, a right-click context menu entry, and hiding comment authors across all videos at once.</p>
+        </div>
+
+        <div class="feature">
+          <svg class="ficon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 20V9"/></svg>
+          <h3><span class="l-ru">Контроль ленты</span><span class="l-en">Feed control</span></h3>
+          <p class="l-ru">Отключение Shorts целиком, скрытие всех комментариев, ленты на главной и раздела «В тренде».</p>
+          <p class="l-en">Turn off Shorts entirely, hide all comments, the home feed and the Trending section.</p>
+        </div>
+
+        <div class="feature">
+          <svg class="ficon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <h3><span class="l-ru">Приватность по умолчанию</span><span class="l-en">Private by default</span></h3>
+          <p class="l-ru">Расширение не отправляет данные. Вообще никакие и никуда. Списки и настройки хранятся локально, код открыт для проверки.</p>
+          <p class="l-en">The extension sends no data. None, anywhere. Lists and settings are stored locally, and the code is open for review.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="section section-alt">
+    <div class="container">
+      <h2><span class="l-ru">Готовые категории</span><span class="l-en">Preset categories</span></h2>
+      <p class="section-sub l-ru">Каждую категорию можно включить отдельно — или все сразу кнопкой свободы.</p>
+      <p class="section-sub l-en">Each category can be enabled on its own — or all at once with the freedom button.</p>
+      <div class="cat-grid">
+        <div class="cat"><span class="cat-e">🔞</span> NSFW</div>
+        <div class="cat"><span class="cat-e">🤖</span> <span class="l-ru">AI-мусор</span><span class="l-en">AI Trash</span></div>
+        <div class="cat"><span class="cat-e">🎰</span> <span class="l-ru">Казино и ставки</span><span class="l-en">Casino &amp; Gambling</span></div>
+        <div class="cat"><span class="cat-e">🪖</span> <span class="l-ru">Военная пропаганда</span><span class="l-en">Military Propaganda</span></div>
+        <div class="cat"><span class="cat-e">🙏</span> <span class="l-ru">Религиозные секты</span><span class="l-en">Religious Sects</span></div>
+        <div class="cat"><span class="cat-e">⚠️</span> <span class="l-ru">Вредный контент</span><span class="l-en">Harmful Content</span></div>
+        <div class="cat"><span class="cat-e">🩸</span> <span class="l-ru">Насилие и жесть</span><span class="l-en">Violence &amp; Gore</span></div>
+        <div class="cat"><span class="cat-e">🗑️</span> <span class="l-ru">Треш-каналы</span><span class="l-en">Trash Channels</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section">
+    <div class="container how-grid">
+      <div>
+        <h2><span class="l-ru">Как это работает</span><span class="l-en">How it works</span></h2>
+        <p class="l-ru">
+          Каждая категория — это папка с тремя текстовыми файлами. Одна запись —
+          одна строка; строки, начинающиеся с <code>#</code>, — комментарии.
+        </p>
+        <p class="l-en">
+          Every category is a folder with three text files. One entry per line;
+          lines starting with <code>#</code> are comments.
+        </p>
+        <ul class="how-list">
+          <li>
+            <code>channels.txt</code> —
+            <span class="l-ru">каналы: URL, @имя или ID. Их видео исчезают из поиска, рекомендаций и лент.</span>
+            <span class="l-en">channels: URL, @handle or ID. Their videos disappear from search, recommendations and feeds.</span>
+          </li>
+          <li>
+            <code>videos.txt</code> —
+            <span class="l-ru">отдельные видео: URL или ID. На случай, когда канал в целом нормальный.</span>
+            <span class="l-en">individual videos: URL or ID. For when the channel itself is fine.</span>
+          </li>
+          <li>
+            <code>words.txt</code> —
+            <span class="l-ru">слова и фразы. Сравниваются без учёта регистра в названиях видео, каналов и комментариях.</span>
+            <span class="l-en">words and phrases. Matched case-insensitively in video titles, channel names and comments.</span>
+          </li>
+        </ul>
+        <p class="l-ru">Отредактировали файлы — перезагрузили расширение на <code>chrome://extensions</code>. Всё.</p>
+        <p class="l-en">Edit the files, reload the extension on <code>chrome://extensions</code>. That's it.</p>
+      </div>
+      <pre class="tree"><code>filters/
+├── nsfw/
+│   ├── channels.txt
+│   ├── videos.txt
+│   └── words.txt
+├── ai-trash/
+├── casino/
+├── military-propaganda/
+├── religious-sects/
+├── harmful-content/
+├── violence-gore/
+└── trash-channels/</code></pre>
+    </div>
+  </section>
+
+  <section id="install" class="section section-alt">
+    <div class="container">
+      <h2><span class="l-ru">Установка</span><span class="l-en">Installation</span></h2>
+      <p class="section-sub l-ru">Пока расширение не опубликовано в Chrome Web Store, оно устанавливается вручную — это занимает меньше минуты.</p>
+      <p class="section-sub l-en">Until the extension is published on the Chrome Web Store, it is installed manually — it takes less than a minute.</p>
+      <ol class="steps">
+        <li>
+          <span class="l-ru">Скачайте код с <a href="https://github.com/ClearNetSky" target="_blank" rel="noopener">GitHub</a> и распакуйте архив.</span>
+          <span class="l-en">Download the code from <a href="https://github.com/ClearNetSky" target="_blank" rel="noopener">GitHub</a> and unpack the archive.</span>
+        </li>
+        <li>
+          <span class="l-ru">Откройте <code>chrome://extensions</code> в Chrome.</span>
+          <span class="l-en">Open <code>chrome://extensions</code> in Chrome.</span>
+        </li>
+        <li>
+          <span class="l-ru">Включите «Режим разработчика» в правом верхнем углу.</span>
+          <span class="l-en">Enable “Developer mode” in the top-right corner.</span>
+        </li>
+        <li>
+          <span class="l-ru">Нажмите «Загрузить распакованное расширение» и выберите папку ClearTube.</span>
+          <span class="l-en">Click “Load unpacked” and select the ClearTube folder.</span>
+        </li>
+        <li>
+          <span class="l-ru">Откройте YouTube. Готово.</span>
+          <span class="l-en">Open YouTube. Done.</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="support" class="section">
+    <div class="container support-box">
+      <div>
+        <h2><span class="l-ru">Поддержать проект</span><span class="l-en">Support the project</span></h2>
+        <p class="l-ru">
+          ClearTube — часть инициативы Clear Net Sky. Мы делаем инструменты, которые помогают
+          людям — в том числе тем, кто борется с зависимостью от NSFW и мусорного контента, —
+          вернуть себе своё внимание. Расширение бесплатное и таким останется.
+        </p>
+        <p class="l-en">
+          ClearTube is part of the Clear Net Sky initiative. We build tools that help people —
+          including those fighting NSFW and junk-content addiction — take their attention back.
+          The extension is free and will stay that way.
+        </p>
+      </div>
+      <div class="support-actions">
+        <a class="btn btn-primary" href="https://buymeacoffee.com/aristarh.ucolov" target="_blank" rel="noopener">Buy Me a Coffee</a>
+        <a class="btn btn-ghost" href="https://www.donationalerts.com/r/aristarh_ucolov" target="_blank" rel="noopener">DonationAlerts</a>
+        <a class="btn btn-ghost" href="https://github.com/ClearNetSky" target="_blank" rel="noopener">
+          <span class="l-ru">Звезда на GitHub</span><span class="l-en">Star on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section section-alt">
+    <div class="container faq">
+      <h2>FAQ</h2>
+
+      <details>
+        <summary><span class="l-ru">Расширение собирает какие-нибудь данные?</span><span class="l-en">Does the extension collect any data?</span></summary>
+        <p class="l-ru">Нет. У ClearTube нет серверов, аналитики и телеметрии. Все списки и настройки лежат в локальном хранилище браузера. Это легко проверить: код открыт, а в манифесте нет доступа ни к чему, кроме youtube.com.</p>
+        <p class="l-en">No. ClearTube has no servers, analytics or telemetry. All lists and settings live in the browser's local storage. This is easy to verify: the code is open, and the manifest requests access to nothing but youtube.com.</p>
+      </details>
+
+      <details>
+        <summary><span class="l-ru">Почему установка через режим разработчика?</span><span class="l-en">Why install via developer mode?</span></summary>
+        <p class="l-ru">Публикация в Chrome Web Store — в планах. Пока проект молодой, установка вручную позволяет обновлять фильтры и получать новые версии сразу, без модерации магазина.</p>
+        <p class="l-en">Chrome Web Store publication is planned. While the project is young, manual installation lets you update filters and get new versions immediately, without store review delays.</p>
+      </details>
+
+      <details>
+        <summary><span class="l-ru">Фильтр слов скрыл нормальное видео. Что делать?</span><span class="l-en">The word filter hid a normal video. What now?</span></summary>
+        <p class="l-ru">Откройте настройки категории и уберите слишком общее слово из words.txt — или добавьте своё, более точное. Заблокированную страницу всегда можно открыть кнопкой «Показать всё равно». Белый список каналов — в планах.</p>
+        <p class="l-en">Open the category's words.txt and remove the overly broad word — or add a more precise one of your own. A blocked page can always be opened with the “Show anyway” button. A channel whitelist is planned.</p>
+      </details>
+
+      <details>
+        <summary><span class="l-ru">Будет ли версия для Firefox?</span><span class="l-en">Will there be a Firefox version?</span></summary>
+        <p class="l-ru">Да, в планах. Расширение написано на Manifest V3 без экзотики, поэтому портирование на Firefox и Edge — вопрос небольших правок.</p>
+        <p class="l-en">Yes, it's planned. The extension is plain Manifest V3 with no exotic APIs, so porting to Firefox and Edge is a matter of small adjustments.</p>
+      </details>
+
+      <details>
+        <summary><span class="l-ru">Как предложить каналы в общие списки?</span><span class="l-en">How do I suggest channels for the shared lists?</span></summary>
+        <p class="l-ru">Откройте issue или pull request в репозитории на GitHub. Списки — обычные текстовые файлы, поэтому вклад может внести любой.</p>
+        <p class="l-en">Open an issue or a pull request in the GitHub repository. The lists are plain text files, so anyone can contribute.</p>
+      </details>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="icon128.png" alt="" width="20" height="20">
+      <span>ClearTube</span>
+      <span class="footer-dim">© 2026 Clear Net Sky · MIT</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/ClearNetSky" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://buymeacoffee.com/aristarh.ucolov" target="_blank" rel="noopener">Buy Me a Coffee</a>
+      <a href="https://www.donationalerts.com/r/aristarh_ucolov" target="_blank" rel="noopener">DonationAlerts</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

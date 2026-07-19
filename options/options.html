@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ClearTube — Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <div class="logo">
+        <span class="logo-icon">🛡️</span>
+        <div>
+          <h1 id="pageTitle">ClearTube</h1>
+          <p class="sub">Clear Net Sky</p>
+        </div>
+      </div>
+      <button id="langBtn" class="icon-btn"></button>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2><span>📝</span> <span id="wordsHdr"></span> <span class="count" id="wordsCount"></span></h2>
+        <p class="hint" id="wordsHint"></p>
+        <textarea id="wordsArea" rows="10" spellcheck="false"></textarea>
+      </section>
+
+      <section class="card">
+        <h2><span>📺</span> <span id="channelsHdr"></span> <span class="count" id="channelsCount"></span></h2>
+        <p class="hint" id="channelsHint"></p>
+        <textarea id="channelsArea" rows="10" spellcheck="false"></textarea>
+      </section>
+
+      <section class="card">
+        <h2><span>🎬</span> <span id="videosHdr"></span> <span class="count" id="videosCount"></span></h2>
+        <p class="hint" id="videosHint"></p>
+        <textarea id="videosArea" rows="10" spellcheck="false"></textarea>
+      </section>
+
+      <section class="card side">
+        <div class="actions">
+          <button id="saveBtn" class="btn primary"></button>
+          <span id="savedMark" class="saved"></span>
+        </div>
+        <div class="actions">
+          <button id="exportBtn" class="btn"></button>
+          <button id="importBtn" class="btn"></button>
+          <input type="file" id="importFile" accept="application/json" hidden>
+        </div>
+
+        <hr>
+
+        <h2><span>📊</span> <span id="statsHdr"></span></h2>
+        <p class="stat-line"><b id="statTotal">0</b> <span id="statTotalLbl"></span></p>
+        <button id="resetStatsBtn" class="btn small"></button>
+
+        <hr>
+
+        <h2><span>📦</span> <span id="presetsHdr"></span></h2>
+        <p class="hint" id="presetsHint"></p>
+        <div id="presetList" class="preset-list"></div>
+
+        <hr>
+
+        <div class="donate-col">
+          <a id="bmcLink" class="donate-btn bmc" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
+          <a id="daLink" class="donate-btn da" target="_blank" rel="noopener">❤️ DonationAlerts</a>
+          <a id="ghLink" class="gh-link" target="_blank" rel="noopener">⭐ github.com/ClearNetSky</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../shared/common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

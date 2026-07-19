@@ -1,0 +1,19 @@
+# ClearTube — Military Propaganda / words.txt
+# Одно слово или фраза на строку. Строки с "#" — комментарии.
+# One word or phrase per line. Lines starting with "#" are comments.
+# Это чувствительная тема: примеры ниже — отправная точка, настройте список под себя.
+# This is a sensitive topic: the examples below are a starting point — tune the list for yourself.
+
+Ватник
+Заребрик
+кацапы
+Козломордый
+лапотник
+москали
+москаль
+оккупантов
+оккупанты
+рашист
+Muscovite
+Ruscist
+Vatnik

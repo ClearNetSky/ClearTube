@@ -1,0 +1,250 @@
+/* ClearTube — styles injected into youtube.com */
+
+/* Hidden items */
+.ct-hidden {
+  display: none !important;
+}
+
+/* Host for the hover block button */
+.ct-host {
+  position: relative !important;
+}
+
+/* Per-item block button (appears on hover) */
+.ct-block-btn {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  z-index: 2200;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #fff;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ct-host:hover .ct-block-btn,
+.ct-block-btn:focus-visible {
+  opacity: 0.95;
+}
+.ct-block-btn:hover {
+  transform: scale(1.1);
+  background: rgba(220, 38, 38, 0.95);
+}
+
+/* Comment author block button */
+.ct-cbtn {
+  margin-left: 6px;
+  width: 18px;
+  height: 18px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #909090;
+  font-size: 11px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  vertical-align: middle;
+}
+ytd-comment-thread-renderer:hover .ct-cbtn,
+ytd-comment-view-model:hover .ct-cbtn,
+ytd-comment-renderer:hover .ct-cbtn {
+  opacity: 0.8;
+}
+.ct-cbtn:hover {
+  color: #fff;
+  background: rgba(220, 38, 38, 0.9);
+  opacity: 1 !important;
+}
+
+/* Popup menu for block actions */
+.ct-menu {
+  position: fixed;
+  z-index: 2147483646;
+  min-width: 230px;
+  max-width: 320px;
+  background: #10182b;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  padding: 6px;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+.ct-menu-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  color: #e6edf7;
+  font-size: 13.5px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ct-menu-item:hover {
+  background: rgba(56, 189, 248, 0.15);
+}
+
+/* Toast */
+.ct-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translate(-50%, 20px);
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #10182b;
+  color: #e6edf7;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 12px;
+  padding: 11px 16px;
+  font-size: 13.5px;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.ct-toast-show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+.ct-toast-undo {
+  border: none;
+  background: rgba(56, 189, 248, 0.18);
+  color: #7dd3fc;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.ct-toast-undo:hover {
+  background: rgba(56, 189, 248, 0.3);
+}
+
+/* Full-page overlay for blocked watch / channel / shorts pages */
+#ct-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483645;
+  background: rgba(2, 6, 17, 0.96);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+.ct-overlay-card {
+  max-width: 460px;
+  width: calc(100% - 48px);
+  text-align: center;
+  background: linear-gradient(160deg, #0f1a30, #0b1220);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 20px;
+  padding: 40px 32px 28px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+}
+.ct-overlay-icon {
+  font-size: 52px;
+  margin-bottom: 14px;
+}
+.ct-overlay-title {
+  color: #f1f5f9;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.ct-overlay-reason {
+  color: #8fa3c0;
+  font-size: 14px;
+  margin-bottom: 26px;
+  line-height: 1.5;
+}
+.ct-overlay-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.ct-overlay-btn {
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.ct-overlay-btn:hover {
+  background: rgba(148, 163, 184, 0.12);
+}
+.ct-overlay-primary {
+  border: none;
+  background: linear-gradient(135deg, #38bdf8, #2563eb);
+  color: #fff;
+}
+.ct-overlay-primary:hover {
+  background: linear-gradient(135deg, #4cc6fa, #2f6bf0);
+}
+.ct-overlay-brand {
+  margin-top: 24px;
+  color: #475569;
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ---- Feature toggles (classes set on <html>) ---- */
+
+/* Block Shorts */
+html.ct-no-shorts ytd-reel-shelf-renderer,
+html.ct-no-shorts ytd-rich-shelf-renderer[is-shorts],
+html.ct-no-shorts ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html.ct-no-shorts grid-shelf-view-model:has(ytm-shorts-lockup-view-model),
+html.ct-no-shorts grid-shelf-view-model:has(ytm-shorts-lockup-view-model-v2),
+html.ct-no-shorts ytd-guide-entry-renderer:has(a[href^="/shorts"]),
+html.ct-no-shorts ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
+html.ct-no-shorts yt-chip-cloud-chip-renderer:has(yt-formatted-string[title="Shorts"]) {
+  display: none !important;
+}
+
+/* Hide all comments */
+html.ct-no-comments ytd-comments#comments,
+html.ct-no-comments #comments.ytd-watch-flexy,
+html.ct-no-comments ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-comments-section"] {
+  display: none !important;
+}
+
+/* Hide home feed */
+html.ct-no-home ytd-browse[page-subtype="home"] ytd-rich-grid-renderer,
+html.ct-no-home ytd-browse[page-subtype="home"] #contents.ytd-rich-grid-renderer {
+  display: none !important;
+}
+
+/* Hide Trending / Explore */
+html.ct-no-trending ytd-guide-entry-renderer:has(a[href="/feed/trending"]),
+html.ct-no-trending ytd-guide-entry-renderer:has(a[href="/feed/explore"]),
+html.ct-no-trending ytd-mini-guide-entry-renderer:has(a[href="/feed/trending"]),
+html.ct-no-trending ytd-mini-guide-entry-renderer:has(a[href="/feed/explore"]),
+html.ct-no-trending ytd-browse[page-subtype="trending"] #contents {
+  display: none !important;
+}

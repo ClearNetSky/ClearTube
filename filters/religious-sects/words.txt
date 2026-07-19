@@ -1,0 +1,9 @@
+# ClearTube — Religious Sects / words.txt
+# Одно слово или фраза на строку. Строки с "#" — комментарии.
+# One word or phrase per line. Lines starting with "#" are comments.
+# Категория намеренно узкая: секты и деструктивные культы, а НЕ религия в целом.
+# This category is intentionally narrow: sects and destructive cults, NOT religion as a whole.
+
+антихрист
+лжепророк
+antihrist

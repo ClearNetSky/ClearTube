@@ -1,0 +1,21 @@
+# ClearTube — Harmful Content / channels.txt
+# Один канал на строку: полный URL, @имя (handle) или ID канала (начинается с UC).
+# One channel per line: full URL, @handle, or channel ID (starts with UC).
+#
+# Примеры / Examples:
+# https://www.youtube.com/@somechannel
+# @somechannel
+# UCxxxxxxxxxxxxxxxxxxxxxx
+UCBgbCm2EOhcD1HbGh3h9oLQ
+UCECiKot6erpWvID0srXBHpQ
+UCMg9yhogwjYUnlDwTiGhPFQ
+UCUGfDbfRIx51kJGGHIFo8Rw
+UCynFJCcxgGEuZkTPlybnERQ
+UC6v-Ht7sFO0z1Qil-EeKD3g
+UClSESjZ4DKVR9fmA4Bmxb9w
+UChAOWVdjthMm_ozZXAy8tzA
+UC3H6mkzOD1SBTbiRM-cbTVw
+UC4nKoJdaXVqDuUyGuPiDD7w
+UCKJjyBXnTRFfOD1GMdijPcQ
+UCvx7K8nVITA5ParcJdIaeDg
+UCArFFN2TxkTUYQ6h7Omm71A

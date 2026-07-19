@@ -1,0 +1,25 @@
+# ClearTube — Violence & Gore / words.txt
+# Одно слово или фраза на строку. Строки с "#" — комментарии.
+# One word or phrase per line. Lines starting with "#" are comments.
+# Осторожно: слова вроде "кровь" / "blood" встречаются и в безобидных видео — настройте под себя.
+# Careful: words like "blood" also appear in harmless videos — tune for yourself.
+
+жесть 18+
+живодёр
+казнь
+обезглавливание
+пытки
+расчленение
+расчленёнка
+смертельное дтп
+снафф
+убийство
+animal abuse
+beheading
+dismember
+execution
+gore
+murder
+real death
+snuff
+torture

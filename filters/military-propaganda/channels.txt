@@ -1,0 +1,28 @@
+# ClearTube — Military Propaganda / channels.txt
+# Один канал на строку: полный URL, @имя (handle) или ID канала (начинается с UC).
+# One channel per line: full URL, @handle, or channel ID (starts with UC).
+#
+# Примеры / Examples:
+# https://www.youtube.com/@somechannel
+# @somechannel
+# UCxxxxxxxxxxxxxxxxxxxxxx
+UCGaPJrSpoA0vXErCkpbf5Kg
+UCyzxCNz2TS2sskTSaj7PGyw
+UCVVNJJXC7TQgPpAjQdgrqNw
+UCdQb5SroZABKkSSFaYaAtmQ
+UCdubelOloxR3wzwJG9x8YqQ
+UCEC4D0dTTJr_EEnEJz15hnQ
+UCNja27y21sjTcvhFXorVX0A
+UCBzDAjLfvBUBVMMP6-K-y0w
+UCG26bSkEjJc7SqGsxoHNnbA
+UCa85JIfBxZgcrsd8Ar7Z9nw
+UCEpBWUGVzpX6XBIKiBQ9Jgg
+UCJlA35j4HHhTLeR6NNxKBCQ
+UCV75i2iZMvzfv-L3VRiuEPw
+UCk-h3QWtISe0d-2q9gEHYMA
+UCXseePVAEi869HSzMQYlINA
+UCOQaU4veqJyYwsA9jLMw73Q
+UCOHviJPZ2Y2sHdOuqG82t2g
+UClcOQlpyZxV0ov2e9I7A2rQ
+UC_2Pifpk981bmvM69nhM69nhM6qg
+UCsIFkCU8mkTAAF2Xn89KO0w

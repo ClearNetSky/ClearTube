@@ -1,0 +1,62 @@
+# ClearTube — Trash Channels / words.txt
+# Одно слово или фраза на строку. Строки с "#" — комментарии.
+# One word or phrase per line. Lines starting with "#" are comments.
+# Главная сила этой категории — файл channels.txt: сюда добавляйте сами треш-каналы.
+# The main power of this category is channels.txt: add the trash channels themselves there.
+
+треш стрим
+trash stream
+треш контент
+шок контент
+shock content
+кликбейт
+clickbait
+вы не поверите
+шокирующая правда
+скандалы интриги расследования
+пранк над
+социальный эксперимент
+психология
+psyhology
+trash stream
+shock content
+trash stream
+trash content
+shock content
+clickbait
+you won't believe
+the shocking truth
+scandals, intrigue, investigations
+prank on
+social experiment
+psychology
+psychology
+trash stream
+shock content
+viral content
+controversial content
+rage bait
+outrage content
+drama
+exposed
+caught on camera
+gone wrong
+gone sexual
+must watch
+insane moments
+crazy reactions
+unbelievable
+mind-blowing
+disturbing content
+NSFW
+cringe content
+fake prank
+reaction video
+drama alert
+internet drama
+conspiracy theory
+dark secrets
+hidden truth
+uncensored
+breaking news
+caught red-handed

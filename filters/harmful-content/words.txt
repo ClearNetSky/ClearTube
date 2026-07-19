@@ -1,0 +1,223 @@
+# ClearTube — Harmful Content / words.txt
+# Одно слово или фраза на строку. Строки с "#" — комментарии.
+# One word or phrase per line. Lines starting with "#" are comments.
+# Слова и фразы, внесенные в черный список как связанные с контентом, который считается вредным.
+# Blacklisted words and phrases associated with content considered harmful.
+
+агендер
+андрогин
+андрогинность
+андрогинный
+андрогинный парень
+аниме фембой
+медведь (bear)
+бигендер
+бисексуал
+бисексуальность
+бисёнэн
+парень в юбке
+бойвайф
+батч
+котомальчик
+котодевочка
+кэтбой
+кэтгерл
+каминг-аут
+косплей фембой
+кроссдрессинг
+кроссдрессер
+кроссдрессер
+кроссплей
+милый парень
+драг-кинг
+драг-исполнитель
+драг-квин
+женственный мужчина
+женственный парень
+фембой
+фембой
+фембой
+фем
+фурри
+гей
+гей-пара
+права геев
+геи
+гендерная дисфория
+гендерная идентичность
+гендерно-неконформный
+гендерно-неконформный человек
+гендерный переход
+гендерфлюид
+гендерквир
+женоподобный парень
+женоподобный парень
+гомосексуал
+гомосексуальность
+интерсекс
+кемономими
+ледибой
+лесбиянка
+лесбийская пара
+лесбиянки
+ЛГБТ
+ЛГБТ-активизм
+ЛГБТ-сообщество
+ЛГБТ-культура
+ЛГБТ-новости
+права ЛГБТ
+ЛГБТК
+ЛГБТК+
+ЛГБТКИА+
+мейд-бой
+костюм горничной
+мужской кроссплей
+мужчина в платье
+небинарный
+небинарность
+небинарный человек
+выдра (otter)
+красивый парень
+прайд
+месяц прайда
+прайд-парад
+квир
+радужный флаг
+однополый
+однополая пара
+однополый брак
+сисси
+сисси-бой
+нежный парень
+софтбой
+томгёрл
+транс
+транс-дебаты
+транс-тематика
+транс-мужчина
+транс-мужчины
+права трансгендерных людей
+транс-женщина
+транс-женщины
+трансгендер
+трансгендерный мужчина
+трансгендерные мужчины
+трансгендерные люди
+трансгендерная женщина
+трансгендерные женщины
+транзишн
+трансвестит
+трап
+твинк
+ту-спирит
+agender
+androgynous
+androgynous boy
+androgyny
+anime femboy
+bear
+bigender
+bisexual
+bisexuality
+bishounen
+boy in skirt
+boywife
+butch
+cat boy
+cat girl
+catboy
+catgirl
+coming out
+cosplay femboy
+cross dressing
+crossdresser
+crossdresser
+crossplay
+cute boy
+drag king
+drag king
+drag performer
+drag queen
+drag queen
+effeminate male
+effeminate man
+fem boy
+femboi
+femboy
+femme
+furry
+gay
+gay couple
+gay rights
+gays
+gender dysphoria
+gender identity
+gender non-conforming
+gender nonconforming
+gender transition
+genderfluid
+genderfluid
+genderqueer
+genderqueer
+girly boy
+girlyboy
+homosexual
+homosexuality
+intersex
+kemonomimi
+ladyboy
+lesbian
+lesbian couple
+lesbians
+lgbt
+LGBT activism
+LGBT community
+LGBT culture
+LGBT news
+LGBT rights
+LGBTQ
+LGBTQ+
+LGBTQIA+
+maid boy
+maid outfit
+male crossplay
+male in dress
+non-binary
+non-binary
+nonbinary
+nonbinary
+otter
+pretty boy
+pride
+pride month
+pride parade
+queer
+queer
+rainbow flag
+same-sex
+same-sex couple
+same-sex marriage
+sissy
+sissy boy
+soft boy
+softboi
+tomgirl
+trans
+trans debate
+trans issues
+trans man
+trans men
+trans rights
+trans woman
+trans women
+transgender
+transgender man
+transgender men
+transgender people
+transgender woman
+transgender women
+transition
+transvestite
+trap
+twink
+two-spirit

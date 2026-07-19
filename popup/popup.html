@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ClearTube</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hdr">
+    <div class="logo">
+      <span class="logo-icon">🛡️</span>
+      <div class="logo-text">
+        <span class="logo-name">ClearTube</span>
+        <span class="logo-by" id="byLabel"></span>
+      </div>
+    </div>
+    <div class="hdr-actions">
+      <button id="langBtn" class="icon-btn" title="Language / Язык"></button>
+      <button id="optionsBtn" class="icon-btn" title="Settings">⚙️</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <p class="tagline" id="tagline"></p>
+
+    <section class="card master-card">
+      <label class="master-row">
+        <span class="master-label" id="masterLabel"></span>
+        <span class="switch big">
+          <input type="checkbox" id="masterToggle">
+          <span class="slider"></span>
+        </span>
+      </label>
+      <div class="stats-row">
+        <span class="stat"><b id="statTotal">0</b> <span id="statTotalLbl"></span></span>
+        <span class="stat-sep">·</span>
+        <span class="stat"><b id="statTab">0</b> <span id="statTabLbl"></span></span>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="catHdr"></h2>
+      <div id="catGrid" class="cat-grid"></div>
+    </section>
+
+    <section>
+      <h2 id="featHdr"></h2>
+      <div id="featList" class="feat-list"></div>
+    </section>
+
+    <section class="card my-filters">
+      <div class="mf-text">
+        <h2 id="mfHdr" class="mf-hdr"></h2>
+        <p id="mfHint" class="mf-hint"></p>
+      </div>
+      <button id="manageBtn" class="manage-btn"></button>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <span class="ftr-label" id="supHdr"></span>
+    <div class="donate-row">
+      <a id="bmcLink" class="donate-btn bmc" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
+      <a id="daLink" class="donate-btn da" target="_blank" rel="noopener">❤️ DonationAlerts</a>
+    </div>
+    <div class="ftr-bottom">
+      <a id="ghLink" class="gh-link" target="_blank" rel="noopener">
+        <span>⭐</span> <span id="ghLabel"></span> — github.com/ClearNetSky
+      </a>
+      <span class="ver">v1.0.0</span>
+    </div>
+  </footer>
+
+  <script src="../shared/common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

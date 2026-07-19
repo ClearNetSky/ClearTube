@@ -1,0 +1,203 @@
+/* ClearTube options page — the original Clear Net Sky dark sky theme */
+
+:root {
+  --bg: #0b1220;
+  --card: #131d31;
+  --card-2: #182541;
+  --border: rgba(148, 163, 184, 0.16);
+  --txt: #e6edf7;
+  --muted: #8fa3c0;
+  --accent: #38bdf8;
+  --accent-2: #2563eb;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background:
+    radial-gradient(1400px 500px at 50% -260px, rgba(56, 189, 248, 0.14), transparent 60%),
+    var(--bg);
+  color: var(--txt);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  min-height: 100vh;
+}
+
+.wrap {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 28px 20px 48px;
+}
+
+/* Header */
+.hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+.logo { display: flex; align-items: center; gap: 12px; }
+.logo-icon { font-size: 34px; }
+h1 {
+  font-size: 24px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #7dd3fc, #60a5fa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.sub { color: var(--muted); font-size: 12.5px; }
+.icon-btn {
+  min-width: 46px;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--txt);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.icon-btn:hover { background: var(--card-2); }
+
+/* Layout */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+}
+.card.side { grid-column: 2; grid-row: 1 / span 3; align-self: start; }
+.card:not(.side) { grid-column: 1; }
+
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; }
+  .card.side, .card:not(.side) { grid-column: 1; grid-row: auto; }
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.count { color: var(--muted); font-weight: 600; font-size: 12px; }
+.hint { color: var(--muted); font-size: 12.5px; margin-bottom: 10px; line-height: 1.45; }
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  background: #0d1526;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--txt);
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 10px 12px;
+}
+textarea:focus { outline: none; border-color: rgba(56, 189, 248, 0.6); }
+
+/* Buttons */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.btn {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card-2);
+  color: var(--txt);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.btn:hover { filter: brightness(1.15); }
+.btn.primary {
+  border: none;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+}
+.btn.small { padding: 7px 12px; font-size: 12px; }
+.saved { color: #34d399; font-size: 13px; font-weight: 700; }
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 16px 0;
+}
+
+.stat-line { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+.stat-line b { color: var(--accent); font-size: 16px; }
+
+/* Presets */
+.preset-list { display: flex; flex-direction: column; gap: 6px; }
+.preset-item {
+  background: #0d1526;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0;
+}
+.preset-item summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  list-style: none;
+}
+.preset-item summary::-webkit-details-marker { display: none; }
+.preset-counts { margin-left: auto; color: var(--muted); font-size: 11.5px; font-weight: 500; }
+.preset-body {
+  padding: 4px 12px 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.preset-body pre {
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-size: 11.5px;
+  max-height: 180px;
+  overflow-y: auto;
+  background: #0a1120;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-top: 4px;
+}
+
+/* Donate */
+.donate-col { display: flex; flex-direction: column; gap: 8px; }
+.donate-btn {
+  text-align: center;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 11px;
+  border-radius: 10px;
+}
+.donate-btn:hover { filter: brightness(1.08); }
+.donate-btn.bmc { background: #ffdd00; color: #201900; }
+.donate-btn.da { background: #f57d07; color: #fff; }
+.gh-link {
+  text-align: center;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 12.5px;
+  padding-top: 4px;
+}
+.gh-link:hover { color: var(--accent); }

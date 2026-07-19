@@ -1,0 +1,34 @@
+# ClearTube — Casino & Gambling / words.txt
+# Одно слово или фраза на строку. Строки с "#" — комментарии.
+# One word or phrase per line. Lines starting with "#" are comments.
+
+1вин
+1win
+1xbet
+азартные игры
+бонус казино
+букмекер
+вавада
+джекпот
+заносы недели
+казино
+мелбет
+мостбет
+покер
+промокод казино
+рулетка
+слот
+слоты
+ставка
+ставки
+betting
+bookmaker
+casino
+gambling
+jackpot
+melbet
+mostbet
+poker
+roulette
+slots
+vavada
